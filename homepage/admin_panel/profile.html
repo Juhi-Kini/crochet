@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+      display: flex;
+      flex-direction: column; /* Arrange header, title, and main vertically */
+      min-height: 100vh; /* Ensure full viewport height */
+    }
+
+    .navbar {
+      background-color: #fff;
+      display: flex;
+      justify-content: space-between;
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: #555;
+      margin: 0 1rem;
+      font-weight: bold;
+    }
+
+    .navbar .logo {
+      color: #6b46c1;
+      font-weight: bold;
+    }
+
+    .dashboard-title {
+      text-align: center;
+      margin: 2rem 0 1rem;
+      font-size: 2rem;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  background-color: #f0f0f0; /* Optional */
+  padding-bottom: 180px; /* Adjust this value to move the container up */
+}
+
+.container {
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 20px;
+  background-color: white;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+    .info p {
+      margin-bottom: 10px;
+    }
+
+    .info span {
+      font-weight: bold;
+      display: inline-block;
+      width: 80px; /* Adjust width as needed for alignment */
+    }
+
+    .logout-button {
+      padding: 10px 20px;
+      border: 2px solid black;
+      border-radius: 20px;
+      background-color: rgb(172, 44, 166);
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+      align-self: center; /* Center the button horizontally */
+    }
+
+    .logout-button:hover {
+      background-color: #c618b4; /* Optional: Add a hover effect */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="logo">Admin<span style="color: black;">Panel</span></div>
+    <div>
+      <a href="index.php">Home</a>
+      <a href="products.html">Products</a>
+      <a href="users.php">Users</a>
+      <a href="message.php">Messages</a>
+      <a href="profile.html">Profile</a>
+    </div>
+  </div>
+
+  <div class="dashboard-title">WELCOME ADMIN</div>
+  <div class="main">
+    <div class="container">
+      <div class="info">
+        <p><span>Username:</span> Admin</p>
+        <p><span>Password:</span> admin123</p>
+        <p><span>Email:</span>crochet@gmail.com</p>
+      </div>
+      <button class="logout-button"><a href="logout.php" style="text-decoration: none;">Logout</a></button>
+    </div>
+  </div>
+</body>
+</html>

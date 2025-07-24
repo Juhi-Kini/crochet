@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Sections</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    .main {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-bottom: 100px; /* Adjust this value to move the container up */
+
+    }
+
+    .container {
+      width: 90%;
+      max-width: 800px;
+      border: 3px solid #6b46c1;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .row {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .box {
+      border: 2px solid #6b46c1;
+      border-radius: 20px;
+      padding: 20px 30px;
+      text-align: center;
+      min-width: 250px;
+    }
+
+    .box h3 {
+      margin-top: 0;
+      margin-bottom: 20px;
+      font-size: 18px;
+    }
+
+    .box button {
+      width: 100%;
+      padding: 10px 0;
+      margin: 10px 0;
+      font-size: 16px;
+      border: 2px solid #6b46c1;
+      border-radius: 10px;
+      background: white;
+      cursor: pointer;
+    }
+
+    .box button:hover {
+      background: #f0f0f0;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+      overflow: hidden;
+
+    }
+
+    .navbar {
+      background-color: #fff;
+      display: flex;
+      justify-content: space-between;
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: #555;
+      margin: 0 1rem;
+      font-weight: bold;
+    }
+
+    .navbar .logo {
+      color: #6b46c1;
+      font-weight: bold;
+    }
+    .dashboard-title {
+      text-align: center;
+      margin: 2rem 0 1rem;
+      font-size: 2rem;
+      font-weight: bold;
+      color: #333;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="logo">Admin<span style="color: black;">Panel</span></div>
+    <div>
+      <a href="index.php">Home</a>
+      <a href="products.html">Products</a>
+      <a href="users.php">Users</a>
+      <a href="message.php">Messages</a>
+      <a href="profile.html">Profile</a>
+    </div>
+  </div>
+  <div class="dashboard-title">Products and Patterns</div>
+
+<div class="main">
+  <div class="container">
+    <div class="row">
+      <div class="box">
+        <h3>Pattern Library</h3>
+        <button><a href="../popular/insert_pattern_lib.php" style="text-decoration: none;">ADD</a></button>
+        <button><a href="../popular/delete_pattern_lib.php" style="text-decoration: none;">DELETE</a></button>
+      </div>
+
+      <div class="box">
+        <h3>Pattern Tutorials</h3>
+        <button><a href="../popular/insert_pattern_tuto.php" style="text-decoration: none;">ADD</a></button>
+        <button><a href="../popular/delete_pattern_tuto.php" style="text-decoration: none;">DELETE</a></button>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="box">
+        <h3>Shop Products</h3>
+        <button><a href="../shop/insert_products.php" style="text-decoration: none;">ADD</a></button>
+        <button><a href="../shop/delete_product.php" style="text-decoration: none;">DELETE</a></button>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

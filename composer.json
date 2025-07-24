@@ -1,0 +1,6 @@
+{
+    "require": {
+        "razorpay/razorpay": "^2.9",
+        "instamojo/instamojo-php": "^1.0"
+    }
+}

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Yarn and Hook Guides
+    </title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background:rgb(221, 105, 213);
+            padding: 25px 30px;
+            color: white;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links li {
+            display: inline;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+            transition: color 0.3s ease-in-out;
+        }
+
+        .nav-links a:hover {
+            color:rgb(196, 17, 127); /* Google-style yellow */
+        }
+        .main {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            font-size: 20px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #f2f2f2;
+        }
+        
+        .return-top {
+            margin-top: 20px;
+            font-style: italic;
+        }
+        h1 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        h2 {
+            font-size: 22px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #444;
+        }
+        
+        p {
+            margin-bottom: 15px;
+        }
+        
+        .step-number {
+            font-weight: bold;
+            font-size: 18px;
+            margin-right: 5px;
+        }
+        
+        .grip-title {
+            font-weight: bold;
+            margin-top: 15px;
+            margin-bottom: 5px;
+        }
+        
+        .divider {
+            border-top: 1px solid #ddd;
+            margin: 20px 0;
+        }
+        
+        .terminology {
+            margin: 20px 0;
+        }
+        
+        .term {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .definition {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .tip-box {
+            background-color: #f8f8f8;
+            border-left: 4px solid #666;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        
+        .tip-title {
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+</style>
+</head>
+<body>
+<!-- HEADER SECTION -->
+<header class="header">
+    <div class="logo">Crocheting</div>
+    <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../chatroom/community.html">Community</a></li>
+        <li><a href="../shop/index.php">Shop</a></li>
+        <li><a href="../chatroom/about_us.html">About Us</a></li>
+        <li><a href="../profile/profile.php">Profile</a></li>
+    </ul>
+</header>
+<div class="main">
+    <h1>Hooks & Needles</h1>
+    
+    <p>As a result of innovation, yarn trends and globalization, the variety of hook and needle sizes and the materials with which they are made has grown over the years. U.S. needle and hook manufacturers continue to use both numbers and/or letters as well as metric sizing (millimeter/mm) on hook and needle packaging. Because letter and number sizing vary from company to company, rely on the package millimeter (mm) sizing, which is an accurate measurement.</p>
+    
+    <p>Regardless of the number, letter or millimeter sizing, always complete a gauge swatch and compare it to the pattern gauge information. If your swatch is larger than the pattern gauge, redo a swatch using a smaller hook or needle. Conversely, if your gauge swatch it too small, redo it using a larger hook or needle to obtain the gauge indicated in the pattern.</p>
+        
+    <h2>Crochet Hook Sizes</h2>
+    
+    <table>
+        <tr>
+            <th>Millimeter Range</th>
+            <th>U.S. Size Range</th>
+        </tr>
+        <tr>
+            <td>2.25 mm</td>
+            <td>B-1</td>
+        </tr>
+        <tr>
+            <td>2.50 mm</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>2.75 mm</td>
+            <td>C-2</td>
+        </tr>
+        <tr>
+            <td>3.125 mm</td>
+            <td>D</td>
+        </tr>
+        <tr>
+            <td>3.25 mm</td>
+            <td>D-3</td>
+        </tr>
+        <tr>
+            <td>3.50 mm</td>
+            <td>E-4</td>
+        </tr>
+        <tr>
+            <td>3.75 mm</td>
+            <td>F-5</td>
+        </tr>
+        <tr>
+            <td>4 mm</td>
+            <td>G-6/td>
+        </tr>
+        <tr>
+            <td>4.25 mm</td>
+            <td>G</td>
+        </tr>
+        <tr>
+            <td>4.50 mm</td>
+            <td>7</td>
+        </tr>
+        <tr>
+            <td>5 mm</td>
+            <td>H-8</td>
+        </tr>
+        <tr>
+            <td>5.25 mm</td>
+            <td>I</td>
+        </tr>
+        <tr>
+            <td>5.50 mm</td>
+            <td>I-9</td>
+        </tr>
+        <tr>
+            <td>5.75 mm</td>
+            <td>J</td>
+        </tr>
+        <tr>
+            <td>6 mm</td>
+            <td>J-10</td>
+        </tr>
+        <tr>
+            <td>6.50 mm</td>
+            <td>K-10 %</td>
+        </tr>
+        <tr>
+            <td>7 mm</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>8 mm</td>
+            <td>L-11</td>
+        </tr>
+        <tr>
+            <td>9 mm</td>
+            <td>M/N-13</td>
+        </tr>
+        <tr>
+            <td>10 mm</td>
+            <td>N/P-15</td>
+        </tr>
+        <tr>
+            <td>11.50 mm</td>
+            <td>P-16</td>
+        </tr>
+        <tr>
+            <td>12 mm</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>15 mm</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>15.75 mm</td>
+            <td>Q</td>
+        </tr>
+        <tr>
+            <td>16 mm</td>
+            <td>Q</td>
+        </tr>
+        <tr>
+            <td>19 mm</td>
+            <td>S</td>
+        </tr>
+        <tr>
+            <td>25 mm</td>
+            <td>T/U/X</td>
+        </tr>
+        <tr>
+            <td>30 mm</td>
+            <td>T/X</td>
+        </tr>
+    </table>    
+    <div class="return-top"><a href="#">Return to top </a></div>
+    <h1>How to hold a crochet hook and yarn</h1>
+    
+    <p>As a crochet beginner, one of the first things you'll need to learn is how to get a grip on your crochet tools. The wonderful thing about crochet is that you only need 2 things – a hook and some yarn. If you're right-handed, hold the hook in your right hand and yarn in the other. If you're left-handed, switch sides.</p>
+    
+    <h2>HOW TO HOLD A CROCHET HOOK (STEP-BY-STEP WITH PHOTOS)</h2>
+    
+    <p>There are two ways to hold a crochet hook. Do what's comfiest for you:</p>
+    
+    <div class="photo-placeholder"><img src="img/basics_1-v1684156672779.webp" width="700px" height="300px"></div>
+    <p class="grip-title">1. Overhand grip</p>
+    <p>Hold the hook like a knife.</p>
+    <div class="photo-placeholder"><img src="img/basics_2-v1684156707280.webp" width="700px" height="300px"></div>
+    <p class="grip-title">2. Pencil grip</p>
+
+    <p>Or hold the hook like a pencil, resting the hook on your middle finger and holding it between your thumb and pointer finger.</p>
+    
+    <h2>HOW TO HOLD CROCHET YARN (STEP-BY-STEP WITH PHOTOS)</h2>
+    
+    <p>Hold the yarn with your right hand. There are lots of ways to hold yarn—the way I hold it is the way my mom taught me. Just like with the hook grip, do what's comfiest for you. The most important thing is to keep constant tension with the working yarn, so that your stitches come out evenly. Did you read that last sentence and wonder—does my yarn have a 9-to-5 job? Let's pause and cover some terminology:</p>
+    
+    <div class="divider"></div>
+    
+    <div class="terminology">
+        <div class="term">WORKING YARN:</div>
+        <div class="definition">The yarn connected to the ball. It's the yarn you'll literally "work" with to crochet.</div>
+        <img src="img/magic-loop-with-words-v1684155788150.webp" width="300px" height="300px">
+        <div class="term">TAIL:</div>
+        <div class="definition">The end of the yarn.</div>
+    </div>
+    
+    <div class="divider"></div>
+    
+    <p class="grip-title">WORKING YARN</p>
+    <p class="grip-title">YARN TAIL</p>
+    
+    <p><span class="step-number">1.</span>Turn your left palm to face you. Hold your piece in front of your hand.</p>
+    <div class="photo-placeholder"><img src="img/HoldYarn1-v1684155863772.webp" width="700px" height="300px"></div>
+    
+    <p><span class="step-number">2.</span>Wrap the working yarn once around your pinky, so that the piece ends up behind your hand.</p>
+    <div class="photo-placeholder"><img src="img/HoldYarn2-v1684155918001.jpg" width="700px" height="300px"></div>
+    
+    <p><span class="step-number">3.</span>Bring the piece up the back of your hand until you can drape it over your pointer finger.</p>
+    <div class="photo-placeholder"><img src="img/HoldYarn3-v1684155951118.webp" width="700px" height="300px"></div>
+    
+    <p><span class="step-number">4.</span>Hold onto the piece with your thumb and middle finger. Move the yarn tail behind your piece. To tighten or loosen the tension of the working yarn, move your pointer finger towards or away from you. The loop for the hook should be in the upper right-hand corner, and your next stitch will be crocheted to the right.</p>
+    <div class="photo-placeholder"><img src="img/HoldYarn4-v1684156001731.jpg" width="700px" height="300px"></div>
+    
+    <div class="tip-box">
+        <div class="tip-title">TIP</div>
+        <p>If your working yarn is super loose after following these steps, try doing step 2 as close as possible to your piece.</p>
+        <p>When you put it all together, the hook should be in front of your working yarn. Your final crocheting position should look something like this:</p>
+        <div class="photo-placeholder"><img src="img/HookAndYarn-v1684156296591.jpg" width="780px" height="400px"></div>
+    </div>
+    <div class="return-top"><a href="#">Return to top </a></div>
+
+</div>
+
+</body>
+</html>
